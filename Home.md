@@ -24,12 +24,19 @@ What is the focus of the Remnant?
 
 (Info provided from people on the Discord:)
 Precisely known: 
+
 humans - tier 1
+
 coalition - tier 1.5
+
 korath automata - tier 2
+
 heliarchs - tier 2.5 (with tier 1.5 civilian outfits aka Coalition)
+
 quarg - tier 3 (nominally)
+
 drak - tier 4 (nominally)
+
 pug - depends on opponent tier(edited)	
 
 Remnant are the oddballs, since they have reverse engineered alien tech:
