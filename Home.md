@@ -20,6 +20,7 @@ What is the focus of the Remnant?
     There's no "swarming things under with numbers" tactics possible with the Remnant, because they don't have numbers. This applies to both population and manufacturing. They've only got three worlds. They're not going to be producing flotillas of ships, except possibly in the most dire of "we're evacuating everyone" type situations. This is the sort of faction that puts massive amounts of training, resources, and responsibility on a small number of people. Good or not, they don't have enough population to depend on getting talented recruits. That means they need to compensate for talent by ensuring that their people have the best possible training, equipment, and support structures.
   - All this probably means that Remnant in general have very broad educations since everyone is expected to be able to fill multiple roles, but probably not as many specialists. 
 	- Ships should be correspondingly few in number but comparatively high power. Having a big fleet should only happen for really major events. 
+	- On the flip side, this is a race poised for flight. They disappeared into the night to get this far, it should be expected that they are prepared to do it again. So having a large number of ships prepped for evacuation wouldn't be out of character.
   - Likewise, ships probably have lower required crew than would be normal for their size because everyone is expected to fill more roles. 
 
 (Info provided from people on the Discord:)
