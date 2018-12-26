@@ -6,22 +6,24 @@ Endless Sky has many interesting factions, and I particularly like both the Wand
 So, here's what I'm basing my content on:
 
 What is the focus of the Remnant?
-	 - They are survivors: Their whole point is to hide from and outlast the Alphas, which they perceive to be an existential threat to humanity. 
-	 - The Remnants main "shtick" is reverse engineering alien tech. (cloaking devices, construction techniques, anti-missile tech, etc)
-	 - In general terms, the Remnant far exceed Republic, Syndicate, and Free World factions. They are theoretically on about the same level as the Hai, but with random bits that are on par with or better than the Korath, and are on course to quickly outpace the Hai. (Hai are stagnant, Remnant are enthusiastially pushing forward)
-	 - In more specific terms, they are notable for having faster ships with built in features, such as cloaking devices, gas giant pressurehulls, shield & hull regeneration, etc. 
-	 - Their ships generally excel at harassment, sniping, and hit & run tactics. Noteably, however, they have no ammunition based weapons. 
-	 - Their default canon is extremely long range and has a slowing effect, which is great for running away from things or stopping things from chasing them.
-	 - Their default turret, on the other hand, is pretty good at pounding stuff in the shorter to medium range.
-	- They are built around the idea of keeping themselves safe, escaping when necessary, and being able to run. 
-	- Tactically speaking, Remnant shouldn't get into pitched battles unless 
-	    a) they're confident of winning, or 
-	    b) they are covering the escape of ship(s) with a greater number of people onboard. 
+ - They are survivors: Their whole point is to hide from and outlast the Alphas, which they perceive to be an existential threat to humanity.
+ - The Remnants main "shtick" is reverse engineering alien tech. (cloaking devices, construction techniques, anti-missile tech, etc) - In general terms, the Remnant far exceed Republic, Syndicate, and Free World factions. They are theoretically on about the same level as the Hai, but with random bits that are on par with or better than the Korath, and are on course to quickly outpace the Hai. (Hai are stagnant, Remnant are enthusiastically pushing forward)
+ - In more specific terms, they are notable for having faster ships with built in features, such as cloaking devices, gas giant pressurehulls, shield & hull regeneration, etc. 
+ - Their ships generally excel at harassment, sniping, and hit & run tactics. Noteably, however, they have no ammunition based weapons. 
+ - Their default canon is extremely long range and has a slowing effect, which is great for running away from things or stopping things from chasing them.
+ - Their default turret, on the other hand, is pretty good at pounding stuff in the shorter to medium range.
+ - They are built around the idea of keeping themselves safe, escaping when necessary, and being able to run. 
+ - Tactically speaking, Remnant shouldn't get into pitched battles unless:
+
+   a) they're confident of winning, or
+
+   b) they are covering the escape of ship(s) with a greater number of people onboard. 
+
     There's no "swarming things under with numbers" tactics possible with the Remnant, because they don't have numbers. This applies to both population and manufacturing. They've only got three worlds. They're not going to be producing flotillas of ships, except possibly in the most dire of "we're evacuating everyone" type situations. This is the sort of faction that puts massive amounts of training, resources, and responsibility on a small number of people. Good or not, they don't have enough population to depend on getting talented recruits. That means they need to compensate for talent by ensuring that their people have the best possible training, equipment, and support structures.
-	 - All this probably means that Remnant in general have very broad educations since everyone is expected to be able to fill multiple roles, but probably not as many specialists. 
-	- Ships should be correspondingly few in number but comparatively high power. Having a big fleet should only happen for really major events. 
-	- On the flip side, this is a race poised for flight. They disappeared into the night to get this far, it should be expected that they are prepared to do it again. So having a large number of ships prepped for evacuation wouldn't be out of character.
-  - Likewise, ships probably have lower required crew than would be normal for their size because everyone is expected to fill more roles. 
+ - All this probably means that Remnant in general have very broad educations since everyone is expected to be able to fill multiple roles, but probably not as many pure specialists. (there will still be lots of specialists, but they aren't exclusive. ex. Just because some engineer is a specialist in reverse engineering isn't going to exempt them from fixing ships in the shipyard like any other engineer)
+- Ships should be correspondingly few in number but comparatively high power. Having a big fleet should only happen for really major events. 
+- On the flip side, this is a race poised for flight. They disappeared into the night to get this far, it should be expected that they are prepared to do it again. So having a large number of ships prepped for evacuation wouldn't be out of character.
+ - Likewise, ships probably have lower required crew than would be normal for their size because everyone is expected to fill more roles. 
 
 (Info provided from people on the Discord:)
 Precisely known: 
@@ -48,3 +50,6 @@ Remnant are the oddballs, since they have reverse engineered alien tech:
  - The cooler is barely better than a human cooling duct. 
  - The battery is probably between tiers 1 and 1.5. 
  - Their weapons are tier 1.5.	
+ 
+ 
+````* * ````
