@@ -9,7 +9,7 @@ What is the focus of the Remnant?
  - They are survivors: Their whole point is to hide from and outlast the Alphas, which they perceive to be an existential threat to humanity.
  - The Remnants main "shtick" is reverse engineering alien tech. (cloaking devices, construction techniques, anti-missile tech, etc) - In general terms, the Remnant far exceed Republic, Syndicate, and Free World factions. They are theoretically on about the same level as the Hai, but with random bits that are on par with or better than the Korath, and are on course to quickly outpace the Hai. (Hai are stagnant, Remnant are enthusiastically pushing forward)
  - In more specific terms, they are notable for having faster ships with built in features, such as cloaking devices, gas giant pressurehulls, shield & hull regeneration, etc. 
- - Their ships generally excel at harassment, sniping, and hit & run tactics. Noteably, however, they have no ammunition based weapons. 
+ - Their ships generally excel at harassment, sniping, and hit & run tactics. Noteably, however, they have only a single ammunition based weapon (EMP torpedo)
  - Their default canon is extremely long range and has a slowing effect, which is great for running away from things or stopping things from chasing them.
  - Their default turret, on the other hand, is pretty good at pounding stuff in the shorter to medium range.
  - They are built around the idea of keeping themselves safe, escaping when necessary, and being able to run. 
@@ -25,22 +25,26 @@ What is the focus of the Remnant?
 - On the flip side, this is a race poised for flight. They disappeared into the night to get this far, it should be expected that they are prepared to do it again. So having a large number of ships prepped for evacuation wouldn't be out of character.
  - Likewise, ships probably have lower required crew than would be normal for their size because everyone is expected to fill more roles. 
 
+**Tier Comparison**
 (Info provided from people on the Discord:)
-Precisely known: 
 
-humans - tier 1
+Humans - tier 1
 
-coalition - tier 1.5
+Hai - tier 1.25
 
-korath automata - tier 2
+Unfettered - tier 1.3 (basically same as Hai, but they develop a new HW and collect JD)
 
-heliarchs - tier 2.5 (with tier 1.5 civilian outfits aka Coalition)
+Coalition - tier 1.5
 
-quarg - tier 3 (nominally)
+Korath automata - tier 2
 
-drak - tier 4 (nominally)
+Heliarchs - tier 2.5 (with tier 1.5 civilian outfits aka Coalition)
 
-pug - depends on opponent tier(edited)	
+Quarg - tier 3 (nominally)
+
+Drak - tier 4 (nominally)
+
+Pug - depends on opponent tier(edited)	
 
 Remnant are the oddballs, since they have reverse engineered alien tech:
  - Their ships are about on par with Hai ships. 
