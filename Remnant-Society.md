@@ -15,3 +15,6 @@ They do have some visual identifiers that label them as being prefects, but they
 They have non-visual ways of establishing exactly who someone is or what level of authority they have. Plume mentions some of the mechanics of it in the Cognizance missions, although the exact means of keeping track isn't specified.
 
 (namely, they have a stringently meritocratic system of identifying someone's overall ability in a wide variety of endeavors. Plume mentions that he is particularly skilled in xenobiology, but very low in military strategy. So he can declare that protecting the Void Sprites is a scientific/xenobilogy priority for the Remnant, but he lacks the military skill to decide what sort of military effort/expenditure protecting the void sprites would be worth.
+
+ # Government
+The result of their current system is that they have a rather flat government with short hierarchies, and one that is particularly fluid since it is possible for someone to both be an almost indisputable authority in one area while also being a rather un-remarkable subordinate in another. (likewise, there is no separation between civilian and military in Remnant society. The two are one and the same. Everyone is part of the military, but not everyone is doing strictly speaking military tasks.)
